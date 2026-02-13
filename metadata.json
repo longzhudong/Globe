@@ -1,0 +1,5 @@
+{
+  "name": "Global EconVis 3D",
+  "description": "Interactive 3D visualization of global economic data, mapping GDP height and composition.",
+  "requestFramePermissions": []
+}
